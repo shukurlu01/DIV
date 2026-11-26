@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>JS1.2</title>
+</head>
+<body>
+
+    <input type="number" id="x">
+    <select id="op">
+        <option>+</option>
+        <option>-</option>
+        <option>*</option>
+        <option>/</option>
+    </select>
+    
+    <input type="number" id="y">
+    <button onclick="calc()">=</button>
+    <span id="result"></span>
+
+    <script>
+        let x = document.getElementById('x');
+        let y = document.getElementById('y');
+        let op = document.getElementById('op');
+        let result = document.getElementById('result');
+
+        function calc(){
+            result.innerHTML = eval(x.value+op.value+y.value);
+        }
+
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>JS1.3</title>
+    <style>
+        #sekil{
+            display: block;
+            width: 600px;
+            height: 400px;
+        }
+    </style>
+</head>
+<body>
+    <select id="meyve" onchange="deyis()">
+        <option value="heyva.jpg">Heyva</option>
+        <option value="alma.jpg">Alma</option>
+        <option value="nar.jpg">Nar</option>
+    </select>
+
+    <img src="" alt="" id="sekil">
+
+    <script>
+        let meyve = document.getElementById('meyve')
+        let sekil = document.getElementById('sekil')
+
+        function deyis(){
+            sekil.src = 'img/' + meyve.value
+        }
+    </script>
+
+</body>
+</html>
