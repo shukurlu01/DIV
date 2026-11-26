@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>taskJS1</title>
+</head>
+<body>
+
+    <input type="text" id="stname" value="kenan">
+    <button onclick="deyis()"><=></button>
+    <input type="text" id="ndname" value="vahid">
+
+
+    <script>
+        let stname = document.getElementById('stname').value;
+        let ndname = document.getElementById('ndname').value;
+        function deyis(){
+            document.getElementById('stname').value = ndname;
+            document.getElementById('ndname').value = stname;
+        }
+    </script>
+    <hr>
+
+    <input type="number" id="x">
+    <input type="number" id="y">
+    <input type="number" id="z">
+    <button onclick="calc()">ok</button>
+    <p>cem: <span id="cem"></span></p>
+    <p>ededi orta: <span id="orta"></span></p>
+    <p>hasil: <span id="hasil"></span></p>
+
+    <script>
+       
+        function calc(){
+            let x = +document.getElementById('x').value;
+            let y = +document.getElementById('y').value;
+            let z = +document.getElementById('z').value;
+            document.getElementById('cem').innerHTML = x + y + z;
+            document.getElementById('orta').innerHTML = (x + y + z) / 3;
+            document.getElementById('hasil').innerHTML = x * y * z;
+        }
+    </script>
+
+
+</body>
+</html>
