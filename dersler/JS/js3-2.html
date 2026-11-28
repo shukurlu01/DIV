@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>js3-2</title>
+</head>
+<body>
+
+    <input type="number" id="n"></input>
+    <button onclick="yaz()">ok</button>
+    <div id="res"></div>
+
+    <script>
+        let n = document.getElementById("n");
+        let res = document.getElementById("res");
+
+        function yaz() {
+            //if (n.value % 2 == 0) {res.innerHTML = "cut";} else{res.innerHTML = "tek";}
+            res.innerHTML = (+n.value % 2 == 0) ? 'cut' : 'tek';
+        }
+    </script>
+
+</body>
+</html>

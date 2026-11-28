@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>js3-3</title>
+</head>
+<body>
+
+    <input type="text" id="name" placeholder="your name">
+    <fieldset>
+        <legend>cinsiyyet</legend>
+        <label> <input type="radio" name="sex" id="female">qadin</label>
+        <label><input type="radio" name="sex" id="male" checked="checked">kisi</label>
+    </fieldset>
+    <button onclick="sayHi()">ok</button>
+    <div id="msg"></div>
+
+    <script>
+        const name = document.getElementById('name');
+        const female = document.getElementById('female');
+        const male = document.getElementById('male');
+        const msg = document.getElementById('msg');
+
+        function sayHi() {
+        /*  if (male.checked) { msg.innerHTML = `salam, ${name.value} bey`}
+            else {msg.innerHTML = `salam, ${name.value} xanim`} */
+            
+            
+            let xitab = (male.checked) ? 'bey' : 'xanim';
+            msg.innerHTML = `salam, ${name.value} ${xitab}`;
+        }
+
+    </script>
+
+</body>
+</html>

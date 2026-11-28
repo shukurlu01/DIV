@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>js3</title>
+</head>
+<body>
+
+    <input type="number" id="x">
+    <button onclick="tehlilEt()">ok</button>
+    <div id="res"></div>
+
+    <script>
+        const x = document.getElementById('x');
+        const res = document.getElementById('res');
+
+        function tehlilEt() {
+            // if (+x.value > 0) res.innerHTML = "musbet";else res.innerHTML = "menfi";
+            /*
+            if (+x.value > 0){
+                res.innerHTML = "musbet";
+            }
+            else if (+x.value < 0){
+                res.innerHTML = "menfi";
+            }
+            else{
+              res.innerHTML = '0';
+            }*/
+
+            res.innerHTML = +x.value > 0 ? 'musbet' : +x.value < 0 ? 'menfi' : '0' ; //ternary operator
+        }
+
+    </script>
+
+</body>
+</html>
