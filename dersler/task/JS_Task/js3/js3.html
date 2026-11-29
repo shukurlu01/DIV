@@ -5,7 +5,7 @@
     <title>js3</title>
 </head>
 <body>
-
+    <!-- 1-->
     <input type="number" id="bal">
     <button onclick="yaz()">ok</button>
     <div id="res"></div>
@@ -20,11 +20,33 @@
             else if (75>=bal.value && bal.value>=51) res.innerHTML = 'kafi';
             else if (50>=bal.value && bal.value>=0) res.innerHTML = 'qeyri-kafi';
             else res.innerHTML = 'yalnis bal'; */
-            
+
             res.innerHTML = (100>=bal.value && bal.value>=91) ? 'ela' : (90>=bal.value && bal.value>=76) ? 'yaxsi' : (75>=bal.value && bal.value>=51) ? 'kafi' : (50>=bal.value && bal.value>=0) ? 'qeyri-kafi' : 'yalnis bal';
         }
 
     </script>
+
+    <br><br>
+    
+    <!-- 2-->
+    <input type="number" id="yas">
+    <button onclick="goster()">ok</button>
+    <div id="result"></div>
+
+    <script>
+        let yas = document.getElementById('yas');
+        const result = document.getElementById('res');
+
+        function goster() {
+            if (12>=yas.value && yas.value>=0) result.innerHTML = 'usag';
+            else if (17>=yas.value && yas.value>=13) result.innerHTML = 'yeniyetme';
+            else if (64>=yas.value && yas.value>=18) result.innerHTML = 'genc';
+            else if (yas.value>=65) result.innerHTML = 'yasli';
+            else result.innerHTML = 'yalnis yas';
+        }
+
+    </script>
+
 
 
 </body>
