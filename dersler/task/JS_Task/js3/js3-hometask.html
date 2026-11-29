@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>js3-1</title>
+</head>
+<body>
+
+    <input type="number" id="x">
+    <button onclick="goster()" id="res">?</button>
+    <input type="number" id="y">
+
+    <br><br>
+
+    <input type="number" id="a" style="width: 40px">
+    <span>x <sup>2</sup></span>
+    <span>+</span> 
+    <input type="number" id="b" style="width: 40px">
+    <span>x</span>
+    <span>+</span>
+    <input type="number" id="c" style="width: 40px">
+    <button onclick="calc()">=</button>
+    <span>0</span> <br> <br>
+    <div>x<sub>1</sub> = <span id="x1"></span></div><br>
+    <div>x<sub>2</sub> = <span id="x2"></span></div><br>
+    
+    
+    
+
+    <script>
+        let x = document.getElementById('x');
+        let res = document.getElementById('res');
+        let y = document.getElementById('y');
+
+        function goster(){
+            if (+x.value > +y.value){ res.innerHTML = '>'; } else{ if ( +x.value == +y.value){ res.innerHTML = '='; } else{ res.innerHTML = '<';} }
+        }
+
+
+
+        
+       
+        
+        function calc(){
+            let a = +document.getElementById('a').value;
+            let b = +document.getElementById('b').value;
+            let c = +document.getElementById('c').value;
+            let x1 = document.getElementById('x1');
+            let x2 = document.getElementById('x2');
+            let d = b ** 2 - 4 * a * c;
+            if (d > 0){
+                x1.innerHTML = (-b + Math.sqrt(d)) / (2 * a);
+                x2.innerHTML = (-b - Math.sqrt(d)) / (2 * a);
+            } else if (d == 0) {
+                x1.innerHTML = -b / (2 * a);
+                x2.innerHTML = 'eyni kok';
+            } else {
+                x1.innerHTML = 'heqiqi kok netu';
+                x2.innerHTML = '';
+            }
+        }
+    </script>
+
+
+</body>
+</html>
