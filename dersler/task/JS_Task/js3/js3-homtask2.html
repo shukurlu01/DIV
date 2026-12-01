@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>js3</title>
+</head>
+<body>
+
+    <!--6-->
+    <input type="number" id="temp" placeholder="temperatur">
+    <button onclick="tempDe()">hava de</button>
+    <div id="hava"></div>
+    <br><br>
+
+    <!--7-->
+    <input type="number" id="num" placeholder="number">
+    <button onclick="numDe()">de</button>
+    <div id="numyaz"></div>
+    <br><br>
+    
+    <!--8-->
+    <input type="number" id="suret" placeholder="suret">
+    <button onclick="cerimeDe()">de</button>
+    <div id="cerime"></div>
+    <br><br>
+        
+    <!--9-->
+    <input type="text" placeholder="name" id="name">
+    <button onclick="sayHi()">ok</button>
+    <div id="msg"></div>
+    <br><br>
+
+    <!--10-->
+    <input type="text" id="pass" placeholder="password">
+    <button onclick="passDe()">pass de</button>
+    <div id="password"></div>
+    
+    
+    
+    <script>
+        //6
+        let hava = document.getElementById('hava');
+
+        function tempDe() {
+            let temp = document.getElementById('temp').value;
+            hava.innerHTML = (temp > 30) ? 'isti' : (temp >= 15) ? 'mulayim' : 'soyug';
+        }
+
+        //7
+        let numyaz = document.getElementById('numyaz');
+
+        function numDe() {
+            let num = +document.getElementById('num').value;
+            numyaz.innerHTML = (num % 5 == 0) ? 'bolunur' : 'bolunmur';
+        }
+
+        //8
+        let cerime = document.getElementById('cerime');
+
+        function cerimeDe() {
+            let suret = +document.getElementById('suret').value;
+            cerime.innerHTML = (suret > 90) ? 'cerime' : 'qaydaya uygun';
+        }
+
+        //9
+        const name = document.getElementById("name").value;
+        const msg = document.getElementById("msg");
+        let time = 19;
+
+        function sayHi() {
+            if (time <= 6) msg.innerHTML = `gecen xeyre qalsin`;
+            else if (time <= 12) msg.innerHTML = `sabahin xeyir`;
+            else if (time <= 18) msg.innerHTML = `Her vaxtin xeyir`;
+            else msg.innerHTML = `axsamin xeyir`;
+        }
+
+        //10
+        const password = document.getElementById("password");
+        function passDe() {
+            let pass = document.getElementById('pass').value;
+            password.innerHTML = (pass.length > 8) ? 'guclu':'zeif';
+        }
+
+    </script>
+
+
+</body>
+</html>
