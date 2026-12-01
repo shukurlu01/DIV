@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>js4</title>
+</head>
+<body>
+
+    <input type="text" placeholder="name" id="name">
+    <button onclick="sayHi()">ok</button>
+    <div id="msg"></div>
+
+    <script>
+        const name = document.getElementById("name").value;
+        const msg = document.getElementById("msg");
+        let time = 19;
+
+        function sayHi() {
+            if (time <= 6) msg.innerHTML = `gecen xeyre qalsin, ${name}`;
+            else if(time <= 12) msg.innerHTML = `sabahin xeyir, ${name}`;
+            else if(time <= 18) msg.innerHTML = `Her vaxtin xeyir, ${name}`;
+            else msg.innerHTML = `axsamin xeyir, ${name}`;
+        }
+
+
+    </script>
+
+</body>
+</html>

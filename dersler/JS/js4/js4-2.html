@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>js4-2</title>
+</head>
+<body>
+    <input type="text" placeholder="midterm" id="m"/>
+    <input type="text" placeholder="final" id="f"/>
+    <button onclick="hesabla()">hesabla</button>
+    <h1></h1>
+
+    <script>
+        const h1 = document.querySelector('h1');
+
+        function hesabla() {
+            const m = +document.getElementById('m').value;
+            const f = +document.getElementById('f').value;
+            if (f > 35 && (m * 0.4 + f * 0.6) >=50)
+                {h1.innerHTML = (f+m>90) ? 'Tebrikler kecdin. Balin A' :
+                (f+m>80)? 'Tebrikler kecdin. Balin B':
+                (f+m>70)? 'Tebrikler kecdin. Balin C':
+                (f+m>60)? 'Tebrikler kecdin. Balin D':'Tebrikler kecdin. Balin E';
+                }else{h1.innerHTML = 'kesildin'
+            }
+        }
+
+    </script>
+
+
+</body>
+</html>
