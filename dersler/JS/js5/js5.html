@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>js5</title>
+    <style>
+        #slider{display: flex; justify-content: space-between; align-items: center; width: 80%; height: 80vh; margin: 10vh auto; box-shadow: 0 0 10px #333; transition: .3s}
+    </style>
+</head>
+<body>
+
+    <div id="slider">
+        <button onclick="change(-1)">⯇</button>
+        <button onclick="change(1)">⯈</button>
+    </div>
+
+
+    <script>
+        const slider = document.getElementById('slider');
+        let i = 1;
+
+        show()
+        let timer = setTimeout(change, 3000, 1)
+        
+        function change(direction) {
+            clearTimeout(timer)
+            i += direction;
+            if(i < 1) {i = 8}
+            if(i > 8) {i = 1}
+            show()
+            timer = setTimeout(change, 3000, 1);
+        }
+        
+        /*
+        function next() {
+            i++
+            if(i > 8) {i = 1}
+            show()
+        }
+        function prev() {
+            i--
+            if(i < 1) {i = 8}
+            show()
+        }*/
+        function show(){
+            slider.style.background = `url(../img/${i}.jpg) center/cover`;
+        }
+        
+
+    </script>
+
+</body>
+</html>
