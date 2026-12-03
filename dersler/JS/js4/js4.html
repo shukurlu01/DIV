@@ -13,9 +13,9 @@
     <script>
         const name = document.getElementById("name").value;
         const msg = document.getElementById("msg");
-        let time = 19;
-
         function sayHi() {
+            let time = new Date().getHours();
+
             if (time <= 6) msg.innerHTML = `gecen xeyre qalsin, ${name}`;
             else if(time <= 12) msg.innerHTML = `sabahin xeyir, ${name}`;
             else if(time <= 18) msg.innerHTML = `Her vaxtin xeyir, ${name}`;
