@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>js6task-3</title>
+    <style>
+        .ag{background: #fff}
+        .qara{background: #000}
+    </style>
+</head>
+<body>
+
+    <table border="1" cellspacing="0" cellpadding="10" id="cedvel"></table>
+
+    <script>
+        let cedvel = document.getElementById("cedvel");
+        let kod = ''
+        
+        for (let i = 0; i <= 8; i++) {
+            kod+="<tr>"
+
+                for (let j = 0; j <= 8; j++) {
+
+                    if ((i+j)%2 == 0){
+                        kod+="<td class='ag'></td>"
+                    }else{
+                        kod+="<td class='qara'></td>"
+                    }
+                }
+            kod+="</tr>"
+        }
+        
+        cedvel.innerHTML = kod
+    </script>
+
+
+</body>
+</html>

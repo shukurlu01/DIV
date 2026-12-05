@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>js6</title>
+</head>
+<body>
+
+    <table border="1" cellspacing="0" cellpadding="10" id="cedvel"></table>
+
+    <script>
+        let cedvel = document.getElementById('cedvel');
+        let kod = ''
+        let say = 1
+
+        for (let i = 0; i <= 10; i++) {
+            kod+="<tr>"
+
+                for (let j = 0; j <= 10; j++) {
+                    kod+="<td>"+ say+"</td>"
+                    say++
+                }
+                kod+="</tr>"
+        }
+
+        cedvel.innerHTML = kod
+
+    </script>
+
+</body>
+</html>
