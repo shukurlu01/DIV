@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>js6-3</title>
+    <style>
+        #list{list-style: none; padding: 0;}
+    </style>
+</head>
+<body>
+
+    <ul id="list"></ul>
+
+    <script>
+        const list = document.getElementById('list');
+        let kod = ''
+        for(let i = 1 ;i <= 9; i++){
+            kod += `<li>2 x ${i} = ${2 * i}</li>`
+        }
+        list.innerHTML = kod
+        
+      
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>js6-2</title>
+</head>
+<body>
+
+    <select id="year">
+        <option>2026</option>
+    </select>
+
+
+    <script>
+        let year = document.getElementById("year");
+        let kod = ''
+        for (let i = new Date().getFullYear() ; i >= 1876; i--) {
+            kod += `<option> ${i} </option>`
+        }
+        year.innerHTML = kod;
+        
+        
+        /*
+        for (let i = 0; i <= 10; i++) {
+            console.log(i + "- salam, esger")
+        }*/
+        
+        
+        
+        /*
+        let c = 0
+
+        while (c < 10) {
+            c++
+            console.log(c + "- salam, esger")
+        } */
+
+    </script>
+
+</body>
+</html>

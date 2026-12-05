@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>js6-4</title>
+</head>
+<body>
+
+    <h1></h1>
+
+    <script>
+        const h1 = document.querySelector('h1')
+        let kod = 0
+        for(let i = 1; i <= 26; i++){
+            if (i < 26){
+                kod += `${i}, `
+            }
+            else{
+                kod += `${i}`
+            }
+        }
+        h1.innerHTML = kod
+    </script>
+
+</body>
+</html>
