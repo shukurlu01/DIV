@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>js6task-3</title>
+    <style>
+        .ag{background: #fff}
+        .qara{background: #000; color: white}
+        .benovseyi { background: #8077dd; color: #fff }
+    </style>
+</head>
+<body>
+
+    <table border="1" cellspacing="0" cellpadding="10" id="cedvel"></table>
+    <br><br>
+    
+    <table border="1" cellspacing="0" cellpadding="10" id="cedvel2"></table>
+    <br><br>
+    
+    <table border="1" cellspacing="0" cellpadding="10" id="cedvel3"></table>
+
+    <script>
+        let cedvel = document.getElementById("cedvel");
+        let kod = ''
+
+        for (let i = 0; i <= 6; i++) {
+            kod+="<tr>"
+
+            for (let j = 0; j <= 6; j++) {
+
+                if (i == j){
+                    kod+="<td class='qara'></td>"
+                }else{
+                    kod+="<td class='ag'></td>"
+                }
+            }
+            kod+="</tr>"
+        }
+
+        cedvel.innerHTML = kod
+        
+        //2
+        let cedvel2 = document.getElementById("cedvel2");
+        let kod2 = ''
+        let say = 1
+
+        for (let i = 0; i < 5; i++) {
+            kod2 += "<tr>"
+
+            for (let j = 0; j < 5; j++) {
+
+                if (say % 2 == 0){
+                    kod2 +="<td class='benovseyi'>"+say+"</td>"
+                }else{
+                    kod2 +="<td class='qara'>"+ say +"</td>"
+                }
+                say++
+            }
+            kod2 +="</tr>"
+        }
+
+        cedvel2.innerHTML = kod2
+        
+        //3
+        let cedvel3 = document.getElementById("cedvel3");
+        let kod3 = ''
+
+        for (let i = 0; i < 6; i++) {
+            kod3 += "<tr>"
+
+            for (let j = 0; j < 6; j++) {
+
+                if (j <= i){
+                    kod3 += "<td class='benovseyi'></td>"
+                }else{
+                    kod3 += "<td class='qara'></td>"
+                }
+            }
+            kod3 += "</tr>"
+        }
+
+        cedvel3.innerHTML = kod3
+        
+        
+    </script>
+
+
+</body>
+</html>
