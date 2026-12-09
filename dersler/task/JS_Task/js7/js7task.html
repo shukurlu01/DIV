@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>js7Hometask</title>
+    <style>
+        body{display: flex; gap: 30px;}
+    </style>
+</head>
+<body>
+
+    <table id="cedvel" border="1" cellpadding="10" cellspacing="0" bgcolor="orange"></table>
+    
+    <table id="cedvel2" border="1" cellpadding="10" cellspacing="0" bgcolor="gray"></table>
+    
+    <table id="cedvel3" border="1" cellpadding="10" cellspacing="0" bgcolor="yellow"></table>
+
+    <table id="cedvel4" border="1" cellpadding="10" cellspacing="0" bgcolor="red"></table>
+    
+    <table id="cedvel5" border="1" cellpadding="10" cellspacing="0" bgcolor="aqua"></table>
+    
+    <table id="cedvel6" border="1" cellpadding="10" cellspacing="0" bgcolor="#9acd32"></table>
+    
+    <table id="cedvel7" border="1" cellpadding="10" cellspacing="0" bgcolor="#d2691e"></table>
+
+    <table id="cedvel8" border="1" cellpadding="10" cellspacing="0" bgcolor="#8a2be2"></table>
+    
+
+    <script>
+        
+        //1
+        const cedvel = document.getElementById('cedvel');
+        let kod = ''
+        let say = 1
+
+        for (let i = 1; i <= 5; i++) {
+            kod += "<tr>"
+                for (let j = 1; j <= 5; j++) {
+                    kod += `<td>${say}</td>`
+                    say++
+                }
+            kod += "</tr>"
+        }
+        cedvel.innerHTML = kod
+        
+        //2
+        const cedvel2 = document.getElementById('cedvel2');
+        let kod2 = ''
+        
+        for (let i = 1; i <= 5; i++) {
+            kod2 += "<tr>"
+                for (let j = 1; j <= 5; j++) {
+                    kod2 += `<td>${((i + j) % 2) ? '1' : '0'}</td>`
+                }
+            kod2 += "</tr>"
+        }
+        cedvel2.innerHTML = kod2
+        
+        //3
+        const cedvel3 = document.getElementById('cedvel3');
+        let kod3 = ''
+        
+        for (let i = 1; i <= 5; i++) {
+            kod3 += "<tr>"
+            for (let j = 0; j <= 4; j++) {
+                kod3 += `<td>${i + j}</td>`
+            }
+            kod3 += "</tr>"
+        }
+        cedvel3.innerHTML = kod3
+        
+        //4
+        const cedvel4 = document.getElementById('cedvel4');
+        let kod4 = ''
+        
+        for (let i = 1; i <= 5; i++) {
+            kod4 += "<tr>"
+            for (let j = 1; j <= 5; j++) {
+                kod4 += `<td>${j}</td>`
+            }
+            kod4 += "</tr>"
+        }
+        cedvel4.innerHTML = kod4
+        
+        //5
+        const cedvel5 = document.getElementById('cedvel5');
+        let kod5 = ''
+        
+        for (let i = 1; i <= 5; i++) {
+            kod5 += "<tr>"
+            for (let j = 1; j <= 5; j++) {
+                kod5 += `<td>${j > i ? '' : j}</td>`
+            }
+            kod5 += "</tr>"
+        }
+        cedvel5.innerHTML = kod5
+        
+        //6
+        const cedvel6 = document.getElementById('cedvel6');
+        let kod6 = ''
+        for (let i = 1; i <= 5; i++) {
+            kod6 += "<tr>"
+            for (let j = 1; j <= 5; j++) {
+                kod6 += `<td>${j % 2 ? j : ''}</td>`
+            }
+            kod6 += "</tr>"
+        }
+        cedvel6.innerHTML = kod6
+
+        //7
+        const cedvel7 = document.getElementById('cedvel7');
+        let kod7 = ''
+        let say2 = 1
+        
+        for (let i = 1; i <= 5; i++) {
+            kod7 += "<tr>"
+            for (let j = 1; j <= 5; j++) {
+                    kod7 += `<td>${(i + j)% 2 ? '' : say2}</td>`
+                    say2++
+            }
+            kod7 += "</tr>"
+        }
+        cedvel7.innerHTML = kod7
+        
+        //8
+        const cedvel8 = document.getElementById('cedvel8');
+        let kod8 = ''
+        
+        for (let i = 1; i <= 7; i++) {
+            kod8 += "<tr>"
+            for (let j = 1; j <= 7; j++) {
+                kod8 += `<td>${i + j}</td>`
+            }
+            kod8 += "</tr>"
+        }
+        cedvel8.innerHTML = kod8
+        
+    </script>
+
+</body>
+</html>
