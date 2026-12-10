@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>js8-2</title>
+    <style>
+        #cdv{border-collapse: collapse}
+        td{ padding: 10px; width: 20px; height: 20px; text-align: center;}
+        .black{background: orange;}
+        .white{background: yellow;}
+    </style>
+</head>
+<body>
+
+    <table id="cdv"></table>
+
+    <script>
+        const cdv = document.getElementById('cdv');
+        let kod = ''
+
+        for (let i = 0; i <= 8; i++){
+            kod += "<tr>"
+            for (let j = 0; j <= 8; j++){
+                let color = i == 0 || j == 0 ? '' : (i + j) % 2 ? 'black' :'white'
+                
+                let cell = i == 0 ? j : j == 0 ? i : ''
+                
+                kod += `<td class=${color}>${cell}</td>`
+            }
+            kod += "</tr>"
+        }
+        cdv.innerHTML = kod;
+
+    </script>
+
+</body>
+</html>

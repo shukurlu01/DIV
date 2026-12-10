@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>js8</title>
+    <style>
+        #cdv{border-collapse: collapse} td{border: 1px solid #333; padding: 10px;}
+    </style>
+</head>
+<body>
+
+    <table id="cdv"></table>
+
+    <script>
+        const cdv = document.getElementById('cdv');
+        let kod = ''
+
+        for (let i = 1; i <= 7; i++){
+            let x = 1
+            kod += "<tr>"
+                for (let j = 1; j <= 7; j++){
+                    let cell = (i + j <= 8 && i <= j || i + j >= 8 && i >= j) ? (j < 4 ? x++ : x--) : ''
+                    kod += `<td>${cell}</td>`
+                }
+            kod += "</tr>"
+        }
+        cdv.innerHTML = kod;
+
+    </script>
+
+</body>
+</html>
