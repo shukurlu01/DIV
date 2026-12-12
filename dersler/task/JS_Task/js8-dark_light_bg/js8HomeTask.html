@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <title>js8HT</title>
     <style>
-        body{display: flex; gap: 20px}
+        body{display: flex; gap: 20px; align-items: flex-start;}
         .yasil{background: limegreen}
     </style>
 </head>
@@ -14,8 +14,15 @@
 
     <table id="cedvel2" border="1" cellspacing="0" cellpadding="10"></table>
     
-    <table id="cedvel" border="1" cellspacing="0" cellpadding="10"></table>
+    <table id="cedvel3" border="1" cellspacing="0" cellpadding="10"></table>
     
+    <table id="cedvel4" border="1" cellspacing="0" cellpadding="10"></table>
+
+    <table id="cedvel5" border="1" cellspacing="0" cellpadding="10"></table>
+
+    <table id="cedvel6" border="1" cellspacing="0" cellpadding="10"></table>
+
+    <table id="cedvel7" border="1" cellspacing="0" cellpadding="10"></table>
 
 
     <script>
@@ -37,11 +44,71 @@
         for (let i = 1; i <= 4; i++) {
             kod2 += '<tr>';
             for (let j = 1; j <= 4; j++) {
-                kod2 += `<td class='${j % 2 ? 'yasil' : ''}'</td>`
+                kod2 += `<td class='${j % 2 ? 'yasil' : ''}'></td>`
             }
             kod2 += '</tr>'
         }
         cedvel2.innerHTML = kod2;
+        
+        //3
+        const cedvel3 = document.getElementById('cedvel3');
+        let kod3 = ''
+        for (let i = 1; i <= 4; i++) {
+            kod3 += '<tr>';
+            for (let j = 1; j <= 4; j++) {
+                kod3 += `<td class='${(i + j) % 2 ? '' : 'yasil'}'></td>`
+            }
+            kod3 += '</tr>'
+        }
+        cedvel3.innerHTML = kod3;
+
+        //4
+        const cedvel4 = document.getElementById('cedvel4');
+        let kod4 = ''
+        for (let i = 1; i <= 4; i++) {
+            kod4 += '<tr>';
+            for (let j = 1; j <= 4; j++) {
+                kod4 += `<td class='${i <= j  ? 'yasil' : ''}'></td>`
+            }
+            kod4 += '</tr>'
+        }
+        cedvel4.innerHTML = kod4;  
+
+        //5
+        const cedvel5 = document.getElementById('cedvel5');
+        let kod5 = ''
+        for (let i = 1; i <= 4; i++) {
+            kod5 += '<tr>';
+            for (let j = 1; j <= 4; j++) {
+                kod5 += `<td class='${i % 2  ? '' : 'yasil'}'></td>`
+            }
+            kod5 += '</tr>'
+        }
+        cedvel5.innerHTML = kod5;
+        
+        //6
+        const cedvel6 = document.getElementById('cedvel6');
+        let kod6 = ''
+        for (let i = 1; i <= 4; i++) {
+            kod6 += '<tr>';
+            for (let j = 1; j <= 4; j++) {
+                kod6 += `<td class='${i + j <= 5  ? 'yasil' : ''}'></td>`
+            }
+            kod6 += '</tr>'
+        }
+        cedvel6.innerHTML = kod6;
+        
+        //7
+        const cedvel7 = document.getElementById('cedvel7');
+        let kod7 = ''
+        for (let i = 1; i <= 8; i++) {
+            kod7 += '<tr>';
+            for (let j = 1; j <= 8; j++) {
+                kod7 += `<td class="${(i <= j && i + j <= 9 || j <= i && i + j >= 9) ?  'yasil': '' }"></td>`
+            }
+            kod7 += '</tr>'
+        }
+        cedvel7.innerHTML = kod7;
 
     </script>
 
