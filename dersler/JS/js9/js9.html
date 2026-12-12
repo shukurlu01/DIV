@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>js9</title>
+    <style>
+        #cdv{border-collapse: collapse; margin: 0 auto;}
+        td{ padding: 10px; width: 20px; height: 20px; text-align: center;}
+        .black{background: orange;}
+        .white{background: yellow;}
+    </style>
+</head>
+<body>
+
+    <select id="letter"></select>
+    <select id="number"></select>
+    <button onclick="get()">ok</button>
+    <table id="cdv"></table>
+
+    <script>
+        const letter = document.getElementById("letter");
+        const number = document.getElementById("number");
+        const cdv = document.getElementById('cdv');
+        let abc = ' ABCDEFGH'
+        for (let i = 1; i <= 8; i++) {
+            letter.innerHTML +=`<option value="${i}">${abc[i]}</option>`
+            number.innerHTML +=`<option>${i}</option>`
+        }
+        
+        get(1, 2)
+        
+        function get(row, col) {
+            //let row = number.value
+            //let col = letter.value
+            let kod = ''
+            for (let i = 0; i <= 8; i++){
+                kod += "<tr>"
+                for (let j = 0; j <= 8; j++){
+                    let color = i == 0 || j == 0 ? '' : (i + j) % 2 ? 'black' :'white'
+
+                    let cell = i == 0 ? abc[j] :
+                        j == 0 ? i :
+                        i == row && j == col ? '♞' :
+                        Math.abs(i - row) == 2 && Math.abs(j - col) == 1 ||
+                        Math.abs(i - row) == 1 && Math.abs(j - col) == 2 ? '*' : ''
+                    let atrib = (cell == '*') ? `onclick="get(${i}, ${j})"` : ''
+                    kod += `<td ${atrib} class=${color}>${cell}</td>`
+                }
+                kod += "</tr>"
+            }
+            cdv.innerHTML = kod;
+
+        }
+        
+    </script>
+
+</body>
+</html>
