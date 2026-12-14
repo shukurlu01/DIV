@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>js9HT</title>
+</head>
+<body>
+
+
+    <div id="seherler"></div>
+    <button onclick="elaveEt()">Elave et</button>
+    <button onclick="sil()">sonuncunu sil</button>
+
+    <script>
+        const seherler = document.getElementById('seherler')
+        const arr = ['Baki', 'Gence']
+        seherler.innerHTML = arr
+
+        function elaveEt() {
+            arr.push('Weki')
+            seherler.innerHTML = arr
+        }
+        function sil() {
+            arr.pop()
+            seherler.innerHTML = arr
+        }
+        
+    </script>
+
+</body>
+</html>
