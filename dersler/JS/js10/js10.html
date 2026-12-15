@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>js10</title>
+</head>
+<body>
+
+    <ul id="list" type="none"></ul>
+    
+    <script>
+
+        const list = document.getElementById('list');
+        
+        // let qrup = new Array();
+        let qrup = ['Natiq','Mehman', 'Akif', 'Deniz']
+
+        let kod = ''
+        document.write(qrup.join(', '))
+        
+        qrup[4] = 'Roza'
+        qrup[11] = 'mesud'
+        qrup[qrup.length] = 'Eli'
+        qrup.push('aytac')
+        
+        console.log(qrup[4])
+        console.log(qrup.at(-1)) 
+        
+        qrup[12] = 'Eli'
+
+        delete qrup[12]
+
+        qrup.splice(12, 1) // 12den sonra 1denesin silir
+        qrup.splice(5, 5) // 5den sonra 5denesin silir
+        
+        qrup.splice(3, 0, 'Ruslan', 'Eli') // 3den sonra 0 dene silir ve onun yerine Ruslan ve Eli elave edir
+        
+
+        for (let i = 0; i < qrup.length; i++) {
+            kod += `<li>${i} - ${qrup[i]}</li>`
+        }
+        list.innerHTML = kod;
+        
+    </script>
+
+</body>
+</html>
