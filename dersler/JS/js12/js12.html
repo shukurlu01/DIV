@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>js12</title>
+    <style>
+        #cdv {
+            border-collapse: collapse;
+        }
+        td {
+            border: 1px solid #333;
+            padding: 10px;
+            width: 50px;
+            height: 50px;
+            font: 1.6em Arial;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+
+    <table id="cdv"></table>
+
+
+    <script>
+        const cdv = document.getElementById('cdv');
+        let kod = ''
+        let arr = []
+
+        for (let i = 1; i <= 8; i++) {
+            arr.push(i)
+            arr.push(i)
+        }
+
+        for (i = 1; i <= 4; i++) {
+            kod += '<tr>';
+                for (j = 1; j <= 4; j++) {
+                    let ind = rnd(0, arr.length - 1)
+
+                    kod += `<td>${arr[ind]}</td>`
+                    arr.splice(ind, 1)
+                }
+            kod += '</tr>';
+        }
+        cdv.innerHTML = kod;
+
+        function rnd(min,max){
+            return Math.floor(Math.random() * (max - min + 1)) + min
+        }
+
+    </script>
+
+</body>
+</html>
